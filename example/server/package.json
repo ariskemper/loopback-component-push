@@ -8,7 +8,7 @@
   "dependencies": {
     "loopback": "~1.7.0",
     "loopback-component-push": "~1.2.0",
-    "loopback-connector-mongodb": "~1.2.0"
+    "loopback-connector-mongodb": "~7.0.2"
   },
   "optionalDependencies": {
     "loopback-explorer": "~1.1.0"
